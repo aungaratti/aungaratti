@@ -9,14 +9,14 @@ Ao longo da minha trajetória profissional e acadêmica, desenvolvi conhecimento
 ## Linguagens conhecidas
 
 <div align="left">
-<a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML"><img alt="HTML5" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"></a><a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS"><img alt="CSS3" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg"></a><a href="https://www.java.com/"><img alt="Java" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"></a><a href="https://www.python.org/"><img alt="Python" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"></a><a href="https://www.devdocs.io/c/"><img alt="C" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg"></a><a href="https://en.wikipedia.org/wiki/Assembly_language"><img alt="Assembly" height="35" src="https://img.shields.io/badge/Assembly-525252?style=flat-square&logo=assemblyscript&logoColor=white"></a>
+<a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML"><img alt="HTML5" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"></a>  <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS"><img alt="CSS3" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg"></a>  <a href="https://www.java.com/"><img alt="Java" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"></a>  <a href="https://www.python.org/"><img alt="Python" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"></a>  <a href="https://www.devdocs.io/c/"><img alt="C" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg"></a>  <a href="https://en.wikipedia.org/wiki/Assembly_language"><img alt="Assembly" height="35" src="https://img.shields.io/badge/Assembly-525252?style=flat-square&logo=assemblyscript&logoColor=white"></a>
 </div>
 
 ## Ferramentas e metodologias conhecidas
 
 <div align="left">
   <a href="https://code.visualstudio.com/">
-    <img alt="VS Code" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg"></a>  <a href="https://git-scm.com/"><img alt="Git" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg"></a><a href="https://github.com/"><img alt="GitHub" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg"></a><a href="https://www.figma.com/"><img alt="Figma" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg"></a>
+    <img alt="VS Code" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg"></a>  <a href="https://git-scm.com/"><img alt="Git" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg"></a>  <a href="https://github.com/"><img alt="GitHub" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg"></a>  <a href="https://www.figma.com/"><img alt="Figma" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg"></a>
 </div>
 
 ## Outros
@@ -29,6 +29,4 @@ Ao longo da minha trajetória profissional e acadêmica, desenvolvi conhecimento
 
 ## Contato
 
-<a href="https://www.linkedin.com/in/alexyaungaratti/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a><a href="https://github.com/aungaratti" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/alexyaungaratti/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>  <a href="https://github.com/aungaratti" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
