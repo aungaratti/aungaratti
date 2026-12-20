@@ -12,7 +12,7 @@ Ao longo da minha trajetória profissional e acadêmica, desenvolvi conhecimento
 <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML"><img alt="HTML5" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"></a>  <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS"><img alt="CSS3" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg"></a>  <a href="https://www.java.com/"><img alt="Java" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"></a>  <a href="https://www.python.org/"><img alt="Python" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"></a>  <a href="https://www.devdocs.io/c/"><img alt="C" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg"></a>  <a href="https://en.wikipedia.org/wiki/Assembly_language"><img alt="Assembly" height="35" src="https://img.shields.io/badge/Assembly-525252?style=flat-square&logo=assemblyscript&logoColor=white"></a>
 </div>
 
-## Ferramentas e metodologias conhecidas
+## Ferramentas conhecidas
 
 <div align="left">
   <a href="https://code.visualstudio.com/">
